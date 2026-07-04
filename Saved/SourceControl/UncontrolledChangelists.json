@@ -1,0 +1,33 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/StarterContent/Audio/Collapse01.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Locomotion/Walk_Stop.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Locomotion/Idle_Break.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Crouched/Crouch_Idle.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Crouched/Crouch_Walk.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/ABP_RPG_Character.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Locomotion/LocomotionBlendSpace1D.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Crouched/CrouchedBlendSpace1D.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/ThirdPerson/Input/Actions/IA_Crouch.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/ThirdPerson/Input/IMC_Default.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Lean/Lean_left.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Lean/Lean_right.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/Mannequins/Meshes/SK_Mannequin.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Lean/leanBlendSpace1D.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Vaulting/VaultOver.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Vaulting/VaultOver_Montage.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Crouched/NewBlendSpace1D.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Lean/NewBlendSpace1D.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Crouched/Crouh_Walk.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/Locomotion/NewBlendSpace1D.uasset",
+				"C:/Users/Andrei/Documents/Unreal Projects/MyRPG_UE5_1/Content/Characters/RPG_Character/Animation/ABP_Locomotion.uasset"
+			]
+		}
+	]
+}
